@@ -20,7 +20,7 @@ Every script starts with a header (Purpose, Inputs, Outputs, Run, Paper). Non-ob
 
 **Data and weights:**
 - Videos are not redistributed; see SEAMAP-SA and FWC FIM.
-- Detector weights: <WEIGHTS_LINK>. Place `best.pt` at `runs/detect/runs_ablation/yolo26s/weights/best.pt`.
+- Detector weights: [yolo26s_fathomnet_gfisher.pt](https://github.com/Celestius29/uwvlm-grounded-reporting/releases/download/v1.0.0/yolo26s_fathomnet_gfisher.pt) (release v1.0.0). Save it as `runs/detect/runs_ablation/yolo26s/weights/best.pt`.
 
 ## 1. Setup
 
