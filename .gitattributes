@@ -1,0 +1,4 @@
+# Frozen verifier: keep bytes exact on every OS (SHA-256 in verifier_freeze.txt)
+claim_parser.py -text
+claim_schema.py -text
+*.zip binary
