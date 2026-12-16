@@ -1,0 +1,42 @@
+{
+ "parents": {
+  "Anthiadidae": [
+   "Pronotogrammus martinicensis"
+  ],
+  "Pomacentridae": [
+   "Chromis"
+  ],
+  "Sabellidae": [],
+  "Asteroidea": [],
+  "Porifera": [],
+  "Ophiuroidea": [],
+  "Actiniaria": []
+ },
+ "val_groups": [
+  "SC2:03-13-21:15-45",
+  "SC2:03-15-21:14-53",
+  "SC2:03-15-21:16-47",
+  "SC2:04-05-21:17-18",
+  "SC4:03-15-21:13-22",
+  "SC4:03-17-21:15-08",
+  "SC4:03-21-21:20-32",
+  "SC4:03-21-21:22-13",
+  "gfisher:761901066",
+  "gfisher:761901183",
+  "gfisher:761901310",
+  "gfisher:761901358",
+  "gfisher:761901359",
+  "gfisher:761901362",
+  "gfisher:762101336",
+  "gfisher:762101493",
+  "gfisher:762101515",
+  "gfisher:762101520",
+  "gfisher:762101524",
+  "https://storage.googleapis.com/nmfs_odp_hq/nodd_tools/datasets/gfisher/2021_NCD-070b",
+  "https://storage.googleapis.com/nmfs_odp_hq/nodd_tools/datasets/gfisher/2021_NCD_152b",
+  "https://storage.googleapis.com/nmfs_odp_hq/nodd_tools/datasets/gfisher/2021_NCN_042a",
+  "https://storage.googleapis.com/nmfs_odp_hq/nodd_tools/datasets/gfisher/2021_NCO-073d2",
+  "https://storage.googleapis.com/nmfs_odp_hq/nodd_tools/datasets/gfisher/761901231_Cam2"
+ ],
+ "note": "populate species->genus->family->order from WoRMS; parents listed here are observed uncertainty labels"
+}

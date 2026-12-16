@@ -1,0 +1,478 @@
+{
+ "taxonomy": {
+  "Anomura": {
+   "aphia_id": 106671,
+   "rank": "Infraorder",
+   "genus": null,
+   "family": null,
+   "order": "Decapoda",
+   "class": "Malacostraca",
+   "phylum": "Arthropoda",
+   "valid_name": "Anomura"
+  },
+  "Balistes capriscus": {
+   "aphia_id": 154721,
+   "rank": "Species",
+   "genus": "Balistes",
+   "family": "Balistidae",
+   "order": "Tetraodontiformes",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Balistes capriscus"
+  },
+  "Calamus leucosteus": {
+   "aphia_id": 275970,
+   "rank": "Species",
+   "genus": "Calamus",
+   "family": "Sparidae",
+   "order": "Eupercaria incertae sedis",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Calamus leucosteus"
+  },
+  "Calamus nodosus": {
+   "aphia_id": 159243,
+   "rank": "Species",
+   "genus": "Calamus",
+   "family": "Sparidae",
+   "order": "Eupercaria incertae sedis",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Calamus nodosus"
+  },
+  "Caranx crysos": {
+   "aphia_id": 126802,
+   "rank": "Species",
+   "genus": "Caranx",
+   "family": "Carangidae",
+   "order": "Carangiformes",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Caranx crysos"
+  },
+  "Centropristis philadelphica": {
+   "aphia_id": 159347,
+   "rank": "Species",
+   "genus": "Centropristis",
+   "family": "Serranidae",
+   "order": "Perciformes",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Centropristis philadelphica"
+  },
+  "Chaetodon ocellatus": {
+   "aphia_id": 159662,
+   "rank": "Species",
+   "genus": "Chaetodon",
+   "family": "Chaetodontidae",
+   "order": "Acanthuriformes",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Chaetodon ocellatus"
+  },
+  "Chaetodon sedentarius": {
+   "aphia_id": 234107,
+   "rank": "Species",
+   "genus": "Chaetodon",
+   "family": "Chaetodontidae",
+   "order": "Acanthuriformes",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Chaetodon sedentarius"
+  },
+  "Chromis": {
+   "aphia_id": 126045,
+   "rank": "Genus",
+   "genus": "Chromis",
+   "family": "Pomacentridae",
+   "order": "Ovalentaria incertae sedis",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Chromis"
+  },
+  "Epinephelus morio": {
+   "aphia_id": 159354,
+   "rank": "Species",
+   "genus": "Epinephelus",
+   "family": "Epinephelidae",
+   "order": "Perciformes",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Epinephelus morio"
+  },
+  "Haemulon aurolineatum": {
+   "aphia_id": 158807,
+   "rank": "Species",
+   "genus": "Haemulon",
+   "family": "Haemulidae",
+   "order": "Eupercaria incertae sedis",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Haemulon aurolineatum"
+  },
+  "Halichoeres": {
+   "aphia_id": 158813,
+   "rank": "Genus",
+   "genus": "Halichoeres",
+   "family": "Labridae",
+   "order": "Eupercaria incertae sedis",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Halichoeres"
+  },
+  "Halichoeres bivittatus": {
+   "aphia_id": 158815,
+   "rank": "Species",
+   "genus": "Halichoeres",
+   "family": "Labridae",
+   "order": "Eupercaria incertae sedis",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Halichoeres bivittatus"
+  },
+  "Holacanthus bermudensis": {
+   "aphia_id": 159284,
+   "rank": "Species",
+   "genus": "Holacanthus",
+   "family": "Pomacanthidae",
+   "order": "Acanthuriformes",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Holacanthus bermudensis"
+  },
+  "Hyporthodus flavolimbatus": {
+   "aphia_id": 475077,
+   "rank": "Species",
+   "genus": "Hyporthodus",
+   "family": "Epinephelidae",
+   "order": "Perciformes",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Hyporthodus flavolimbatus"
+  },
+  "Lachnolaimus maximus": {
+   "aphia_id": 158822,
+   "rank": "Species",
+   "genus": "Lachnolaimus",
+   "family": "Labridae",
+   "order": "Eupercaria incertae sedis",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Lachnolaimus maximus"
+  },
+  "Lutjanus campechanus": {
+   "aphia_id": 159795,
+   "rank": "Species",
+   "genus": "Lutjanus",
+   "family": "Lutjanidae",
+   "order": "Eupercaria incertae sedis",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Lutjanus campechanus"
+  },
+  "Lutjanus griseus": {
+   "aphia_id": 159797,
+   "rank": "Species",
+   "genus": "Lutjanus",
+   "family": "Lutjanidae",
+   "order": "Eupercaria incertae sedis",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Lutjanus griseus"
+  },
+  "Lutjanus synagris": {
+   "aphia_id": 159800,
+   "rank": "Species",
+   "genus": "Lutjanus",
+   "family": "Lutjanidae",
+   "order": "Eupercaria incertae sedis",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Lutjanus synagris"
+  },
+  "Malacanthus plumieri": {
+   "aphia_id": 277261,
+   "rank": "Species",
+   "genus": "Malacanthus",
+   "family": "Malacanthidae",
+   "order": "Eupercaria incertae sedis",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Malacanthus plumieri"
+  },
+  "Mycteroperca microlepis": {
+   "aphia_id": 273880,
+   "rank": "Species",
+   "genus": "Mycteroperca",
+   "family": "Epinephelidae",
+   "order": "Perciformes",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Mycteroperca microlepis"
+  },
+  "Mycteroperca phenax": {
+   "aphia_id": 159233,
+   "rank": "Species",
+   "genus": "Mycteroperca",
+   "family": "Epinephelidae",
+   "order": "Perciformes",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Mycteroperca phenax"
+  },
+  "Opistognathus": {
+   "aphia_id": 159746,
+   "rank": "Genus",
+   "genus": "Opistognathus",
+   "family": "Opistognathidae",
+   "order": "Ovalentaria incertae sedis",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Opistognathus"
+  },
+  "Pagrus pagrus": {
+   "aphia_id": 127063,
+   "rank": "Species",
+   "genus": "Pagrus",
+   "family": "Sparidae",
+   "order": "Eupercaria incertae sedis",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Pagrus pagrus"
+  },
+  "Priacanthus arenatus": {
+   "aphia_id": 127005,
+   "rank": "Species",
+   "genus": "Priacanthus",
+   "family": "Priacanthidae",
+   "order": "Eupercaria incertae sedis",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Priacanthus arenatus"
+  },
+  "Pristigenys alta": {
+   "aphia_id": 159295,
+   "rank": "Species",
+   "genus": "Pristigenys",
+   "family": "Priacanthidae",
+   "order": "Eupercaria incertae sedis",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Pristigenys alta"
+  },
+  "Pristipomoides": {
+   "aphia_id": 159804,
+   "rank": "Genus",
+   "genus": "Pristipomoides",
+   "family": "Lutjanidae",
+   "order": "Eupercaria incertae sedis",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Pristipomoides"
+  },
+  "Prognathodes aya": {
+   "aphia_id": 273370,
+   "rank": "Species",
+   "genus": "Prognathodes",
+   "family": "Chaetodontidae",
+   "order": "Acanthuriformes",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Prognathodes aya"
+  },
+  "Pronotogrammus martinicensis": {
+   "aphia_id": 282365,
+   "rank": "Species",
+   "genus": "Pronotogrammus",
+   "family": "Anthiadidae",
+   "order": "Perciformes",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Pronotogrammus martinicensis"
+  },
+  "Ptereleotris": {
+   "aphia_id": 204246,
+   "rank": "Genus",
+   "genus": "Ptereleotris",
+   "family": "Microdesmidae",
+   "order": "Gobiiformes",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Ptereleotris"
+  },
+  "Pterois": {
+   "aphia_id": 204051,
+   "rank": "Genus",
+   "genus": "Pterois",
+   "family": "Scorpaenidae",
+   "order": "Perciformes",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Pterois"
+  },
+  "Rhomboplites aurorubens": {
+   "aphia_id": 159807,
+   "rank": "Species",
+   "genus": "Rhomboplites",
+   "family": "Lutjanidae",
+   "order": "Eupercaria incertae sedis",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Rhomboplites aurorubens"
+  },
+  "Selene vomer": {
+   "aphia_id": 159649,
+   "rank": "Species",
+   "genus": "Selene",
+   "family": "Carangidae",
+   "order": "Carangiformes",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Selene vomer"
+  },
+  "Seriola dumerili": {
+   "aphia_id": 126816,
+   "rank": "Species",
+   "genus": "Seriola",
+   "family": "Carangidae",
+   "order": "Carangiformes",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Seriola dumerili"
+  },
+  "Seriola rivoliana": {
+   "aphia_id": 126818,
+   "rank": "Species",
+   "genus": "Seriola",
+   "family": "Carangidae",
+   "order": "Carangiformes",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Seriola rivoliana"
+  },
+  "Serranus annularis": {
+   "aphia_id": 273890,
+   "rank": "Species",
+   "genus": "Serranus",
+   "family": "Serranidae",
+   "order": "Perciformes",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Serranus annularis"
+  },
+  "Serranus phoebe": {
+   "aphia_id": 273903,
+   "rank": "Species",
+   "genus": "Serranus",
+   "family": "Serranidae",
+   "order": "Perciformes",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Serranus phoebe"
+  },
+  "Serranus subligarius": {
+   "aphia_id": 159236,
+   "rank": "Species",
+   "genus": "Serranus",
+   "family": "Serranidae",
+   "order": "Perciformes",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Serranus subligarius"
+  },
+  "Stenotomus caprinus": {
+   "aphia_id": 159810,
+   "rank": "Species",
+   "genus": "Stenotomus",
+   "family": "Sparidae",
+   "order": "Eupercaria incertae sedis",
+   "class": "Teleostei",
+   "phylum": "Chordata",
+   "valid_name": "Stenotomus caprinus"
+  }
+ },
+ "by_family": {
+  "(no family -- rank=Infraorder, class=Malacostraca)": [
+   "Anomura"
+  ],
+  "Balistidae": [
+   "Balistes capriscus"
+  ],
+  "Sparidae": [
+   "Calamus leucosteus",
+   "Calamus nodosus",
+   "Pagrus pagrus",
+   "Stenotomus caprinus"
+  ],
+  "Carangidae": [
+   "Caranx crysos",
+   "Selene vomer",
+   "Seriola dumerili",
+   "Seriola rivoliana"
+  ],
+  "Serranidae": [
+   "Centropristis philadelphica",
+   "Serranus annularis",
+   "Serranus phoebe",
+   "Serranus subligarius"
+  ],
+  "Chaetodontidae": [
+   "Chaetodon ocellatus",
+   "Chaetodon sedentarius",
+   "Prognathodes aya"
+  ],
+  "Pomacentridae": [
+   "Chromis"
+  ],
+  "Epinephelidae": [
+   "Epinephelus morio",
+   "Hyporthodus flavolimbatus",
+   "Mycteroperca microlepis",
+   "Mycteroperca phenax"
+  ],
+  "Haemulidae": [
+   "Haemulon aurolineatum"
+  ],
+  "Labridae": [
+   "Halichoeres",
+   "Halichoeres bivittatus",
+   "Lachnolaimus maximus"
+  ],
+  "Pomacanthidae": [
+   "Holacanthus bermudensis"
+  ],
+  "Lutjanidae": [
+   "Lutjanus campechanus",
+   "Lutjanus griseus",
+   "Lutjanus synagris",
+   "Pristipomoides",
+   "Rhomboplites aurorubens"
+  ],
+  "Malacanthidae": [
+   "Malacanthus plumieri"
+  ],
+  "Opistognathidae": [
+   "Opistognathus"
+  ],
+  "Priacanthidae": [
+   "Priacanthus arenatus",
+   "Pristigenys alta"
+  ],
+  "Anthiadidae": [
+   "Pronotogrammus martinicensis"
+  ],
+  "Microdesmidae": [
+   "Ptereleotris"
+  ],
+  "Scorpaenidae": [
+   "Pterois"
+  ]
+ },
+ "unresolved": [],
+ "backoff_order": [
+  "species",
+  "genus",
+  "family",
+  "order"
+ ]
+}

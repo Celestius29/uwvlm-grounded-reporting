@@ -1,0 +1,43 @@
+path: fathomnet_reef   # relative to the folder you run from
+train: images/train
+val: images/val
+nc: 38
+names:
+  0: Anomura
+  1: Balistes capriscus
+  2: Calamus leucosteus
+  3: Calamus nodosus
+  4: Caranx crysos
+  5: Centropristis philadelphica
+  6: Chaetodon ocellatus
+  7: Chaetodon sedentarius
+  8: Chromis
+  9: Epinephelus morio
+  10: Haemulon aurolineatum
+  11: Halichoeres
+  12: Halichoeres bivittatus
+  13: Holacanthus bermudensis
+  14: Hyporthodus flavolimbatus
+  15: Lachnolaimus maximus
+  16: Lutjanus campechanus
+  17: Lutjanus griseus
+  18: Lutjanus synagris
+  19: Malacanthus plumieri
+  20: Mycteroperca microlepis
+  21: Mycteroperca phenax
+  22: Opistognathus
+  23: Pagrus pagrus
+  24: Priacanthus arenatus
+  25: Pristigenys alta
+  26: Pristipomoides
+  27: Prognathodes aya
+  28: Pronotogrammus martinicensis
+  29: Ptereleotris
+  30: Pterois
+  31: Rhomboplites aurorubens
+  32: Seriola dumerili
+  33: Seriola rivoliana
+  34: Serranus annularis
+  35: Serranus phoebe
+  36: Serranus subligarius
+  37: Stenotomus caprinus

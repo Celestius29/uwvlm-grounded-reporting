@@ -1,0 +1,16 @@
+# Versions used for the paper runs (Python 3.12.5, Windows 11, CUDA 12.8).
+# Install torch for your CUDA version from https://pytorch.org first.
+torch==2.11.0
+transformers==5.15.0
+accelerate==1.14.0
+huggingface_hub==1.33.0
+ultralytics==8.4.43
+numpy==2.4.4
+opencv-python==4.13.0.92
+matplotlib==3.10.8
+pandas==3.0.2
+Pillow==12.2.0
+requests==2.33.1
+fathomnet==1.10.0
+tqdm==4.67.3
+scikit-learn==1.8.0

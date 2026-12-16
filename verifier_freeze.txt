@@ -1,0 +1,9 @@
+# Verifier freeze: round 5 (second generator model)
+# Frozen 2026-12-03 13:06:44 local time, before any held-out Mistral report was opened.
+# Fitted on the 4 development reports only: mistral-7b-v0.3, pilot_clip.mp4, seed 42.
+# Held-out: all other mistral-7b-v0.3 reports (seeds 1-4, clip3_fwc.mp4). Annotation set: seed 1.
+# Tests at freeze: test_suite.py 20/20, expanded_test_suite.py 194/194.
+# score_annotation.py stops if either hash below differs.
+
+32cfbfb26609f6000c6dddbd24776201fb9f63babb05b69f66a36df89b4a1d94  claim_parser.py
+3817700f7ce18e5c56c54013306102e5787a042a6effb1dea8cf7c6055a2a7f6  claim_schema.py
